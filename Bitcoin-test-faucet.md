@@ -1,3 +1,3 @@
-[0.001/hour](https://testnet-faucet.mempool.co/)
-[0.01](https://coinfaucet.eu/en/btc-testnet/)
-[0.0001](https://bitcoinfaucet.uo1.net/send.php)
++ [0.001/hour](https://testnet-faucet.mempool.co/)
++ [0.01](https://coinfaucet.eu/en/btc-testnet/)
++ [0.0001](https://bitcoinfaucet.uo1.net/send.php)
