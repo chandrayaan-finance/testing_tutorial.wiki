@@ -1,3 +1,6 @@
+# Script tutorial
+[Script tutorial]([](https://en.bitcoin.it/wiki/Script))
+
 # Transaction types
 [Transaction type stats](https://www.quantabytes.com/articles/a-survey-of-bitcoin-transaction-types)
 
