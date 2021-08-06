@@ -1,0 +1,1 @@
++ [0.001/day](https://testnet.help/en/ltcfaucet/testnet)
