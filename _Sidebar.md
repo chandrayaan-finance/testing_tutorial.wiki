@@ -1,5 +1,5 @@
 + Faucets
-  + Bitcoin
-  + Ethereum
+  + [Bitcoin](https://github.com/chandrayaan-finance/testing_tutorial/wiki/Bitcoin-test-faucet)
+  + [Ethereum](https://github.com/chandrayaan-finance/testing_tutorial/wiki/Ethereum-test-faucets)
   + Litecoin
-  + BSC
+  + [BSC](https://github.com/chandrayaan-finance/testing_tutorial/wiki/BSC-faucets)
