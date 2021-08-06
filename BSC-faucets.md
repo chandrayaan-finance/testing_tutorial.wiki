@@ -1,0 +1,1 @@
+[1/day](https://testnet.binance.org/faucet-smart)
